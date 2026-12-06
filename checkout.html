@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Pre-order (test checkout) - The Salt Ledger</title>
+<meta name="description" content="Test checkout for The Salt Ledger. No real payment is taken and nothing is sent.">
+<meta name="theme-color" content="#0b2527">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Salt Ledger, a novel by Mara Eskelund">
+<meta property="og:description" content="Test checkout for The Salt Ledger. No real payment is taken and nothing is sent.">
+<meta property="og:image" content="https://example.com/the-salt-ledger/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cover of The Salt Ledger by Mara Eskelund">
+<meta property="og:url" content="https://example.com/the-salt-ledger/checkout.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+<div class="wrap bar__in">
+<a class="mark" href="index.html">The Salt Ledger</a>
+<nav class="bar__nav" aria-label="Primary"><ul><li><a href="index.html#book">The book</a></li><li><a href="read.html">Sample</a></li><li><a href="index.html#author">Author</a></li><li><a href="index.html#events">Events</a></li><li><a href="press.html">Press</a></li></ul></nav>
+<a class="btn btn--gold btn--sm" href="checkout.html?format=hardcover"><span data-when="before">Pre-order</span><span data-when="out" hidden>Buy now</span></a>
+<details class="menu"><summary>Menu</summary><ul><li><a href="index.html#book">The book</a></li><li><a href="read.html">Sample</a></li><li><a href="index.html#author">Author</a></li><li><a href="index.html#events">Events</a></li><li><a href="press.html">Press</a></li></ul></details>
+</div>
+</header>
+<main id="main" class="wrap co">
+<h1 class="page-title">Pre-order The Salt Ledger</h1>
+<p class="testbanner" role="note"><strong>Test checkout: no real payment, nothing is sent.</strong> It shows what a real order would contain.</p>
+<div class="co__grid" data-co>
+<form class="co__form" data-form novalidate>
+<fieldset class="fs"><legend>1. Choose a format</legend><div class="opts"><label class="opt"><input type="radio" name="format" value="hardcover" checked><span class="opt__in"><span class="opt__n">Hardcover</span><span class="opt__d">336 pages, cloth-effect jacket</span><span class="opt__p">$24.00</span></span></label>
+<label class="opt"><input type="radio" name="format" value="paperback"><span class="opt__in"><span class="opt__n">Paperback</span><span class="opt__d">336 pages, flapped cover</span><span class="opt__p">$17.00</span></span></label>
+<label class="opt"><input type="radio" name="format" value="ebook"><span class="opt__in"><span class="opt__n">Ebook</span><span class="opt__d">EPUB and PDF, no DRM</span><span class="opt__p">$9.99</span></span></label></div></fieldset>
+<fieldset class="fs"><legend>2. Quantity</legend><div class="qty"><button type="button" class="qty__b" data-qty="-1" aria-label="One fewer">-</button><input id="f-qty" name="qty" type="number" min="1" max="20" value="1" inputmode="numeric" aria-label="Quantity"><button type="button" class="qty__b" data-qty="1" aria-label="One more">+</button></div></fieldset>
+<fieldset class="fs"><legend>3. Your details</legend>
+<div class="field" data-field="name"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name" role="alert"></p></div><div class="field" data-field="email"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="e-email"><p class="err" id="e-email" role="alert"></p></div><div data-delivery>
+<div class="field" data-field="address"><label for="f-address">Delivery address</label><input id="f-address" name="address" type="text" autocomplete="street-address" aria-describedby="e-address"><p class="err" id="e-address" role="alert"></p></div><div class="field-row"><div class="field" data-field="city"><label for="f-city">City</label><input id="f-city" name="city" type="text" autocomplete="address-level2" aria-describedby="e-city"><p class="err" id="e-city" role="alert"></p></div><div class="field" data-field="postal"><label for="f-postal">Postal code</label><input id="f-postal" name="postal" type="text" autocomplete="postal-code" aria-describedby="e-postal"><p class="err" id="e-postal" role="alert"></p></div></div><div class="field" data-field="country"><label for="f-country">Country</label><input id="f-country" name="country" type="text" autocomplete="country-name" aria-describedby="e-country"><p class="err" id="e-country" role="alert"></p></div></div>
+<div class="field"><label for="f-note">Note for the publisher (optional)</label><textarea id="f-note" name="note" rows="3"></textarea></div>
+</fieldset>
+<button class="btn btn--ink btn--wide" type="submit" data-submit>Place test order</button>
+<p class="msg" data-formmsg role="status"></p>
+</form>
+<aside class="co__sum" aria-labelledby="sum-t"><h2 id="sum-t">Your order</h2>
+<dl class="sum"><div><dt data-sum-item>Hardcover</dt><dd data-sum-unit></dd></div><div><dt>Quantity</dt><dd data-sum-qty>1</dd></div><div><dt>Shipping</dt><dd data-sum-ship></dd></div><div class="sum__total"><dt>Total</dt><dd data-sum-total></dd></div></dl>
+<p class="note" data-link-note hidden></p></aside>
+</div>
+<section class="confirm" data-confirm hidden aria-labelledby="c-t" tabindex="-1">
+<div class="receipt" data-receipt>
+<p class="testbanner" role="note"><strong>Test order: no real payment was taken.</strong></p>
+<h2 id="c-t">Order confirmed</h2>
+<p class="confirm__no">Order number <strong data-c-order></strong></p>
+<dl class="sum" data-c-lines></dl>
+<p class="confirm__who" data-c-who></p>
+</div>
+<div class="payload payload--open"><p class="payload__t">The payload a real checkout would send:</p><pre data-c-json></pre></div>
+<div class="confirm__cta"><button type="button" class="btn btn--ink" data-print>Print receipt</button><a class="btn btn--ghost-ink" href="read.html">Read chapter one</a><button type="button" class="btn btn--ghost-ink" data-again>Start a new order</button></div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap foot__in">
+<div>
+<p class="foot__title">The Salt Ledger</p>
+<p>A novel by Mara Eskelund. Published by Lowtide Press.</p>
+<p class="foot__small">Lowtide Press is a fictional imprint used in this template. Sample content. Built from the starter-book template (MIT).</p>
+</div>
+<ul class="foot__links"><li><a href="read.html">Read chapter one</a></li><li><a href="checkout.html">Pre-order</a></li><li><a href="press.html">Press kit</a></li><li><a href="index.html#faq">FAQ</a></li></ul>
+</div>
+</footer>
+<script src="content.js" defer></script>
+<script src="assets/js/logic.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/checkout.js" defer></script>
+</body>
+</html>
