@@ -4,7 +4,7 @@
 
 A fast static author and book-launch website: a 3D cover mock, launch countdown, chapter list, a real sample-chapter reader, a test checkout, a press kit, newsletter sign-up, FAQ and an empty reviews state. HTML, CSS and vanilla JavaScript. No framework, no dependencies, no keys.
 
-Live demo: <DEMO_URL>
+Live demo: https://book.demo.logicpacks.io/
 
 ![starter-book screenshot](docs/screenshot.png)
 
