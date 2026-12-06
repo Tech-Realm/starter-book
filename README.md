@@ -94,3 +94,7 @@ uvx logicpacks@latest remix github.com/Tech-Realm/starter-book
 ## License
 
 MIT. Fonts (Newsreader, Instrument Sans) are under the SIL Open Font License 1.1, see `assets/fonts/LICENSE.txt`.
+
+## Deploy in one command
+
+`./deploy.sh` publishes the site to Cloudflare Pages in your own account (it copies only the served files into `dist/`). Any static host works too.
