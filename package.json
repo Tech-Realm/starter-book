@@ -1,0 +1,14 @@
+{
+  "name": "starter-book",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static author and book-launch website: cover mock, countdown, chapter reader, mock checkout, press kit. No dependencies.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "sh ./dev.sh",
+    "start": "sh ./dev.sh",
+    "build": "node scripts/build.js",
+    "check": "node scripts/check.js",
+    "test": "node scripts/check.js && node --test"
+  }
+}
