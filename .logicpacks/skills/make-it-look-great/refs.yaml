@@ -1,0 +1,75 @@
+version: 1
+kind: project
+code:
+  - id: tokens
+    path: assets/css/site.css
+    symbol: ink
+    lines: [7, 22]
+    sha256: 2a55ce31ec5195be626d595a6ac1899c504c007d0647a602e2054a6e16ca8303
+    role: config
+  - id: cover-art
+    path: scripts/lib/art.js
+    symbol: coverSvg
+    lines: [30, 65]
+    sha256: b9f5a0bbd1085252cb4b1c6036baf9a2186a012a2a42d3dcda36ea9b6ba67b43
+    role: renders
+  - id: book-mock-markup
+    path: scripts/lib/pages.js
+    symbol: bookMock
+    lines: [108, 112]
+    sha256: a083f962bf0e94c4ccb8eea052ef0a39e108a9e72fe566d63e74bcb4333310a2
+    role: renders
+  - id: book-mock-css
+    path: assets/css/site.css
+    symbol: stage
+    lines: [109, 118]
+    sha256: efd0e8962bf756f9bec9643f0276809a8c8c18f254e0dffa62e97a3768261c92
+    role: config
+  - id: countdown
+    path: assets/js/logic.js
+    symbol: countdownState
+    lines: [8, 23]
+    sha256: 75309bd53fcf2519f6877b728f050d471443ec0a2817d4c6771f11ae38260e71
+    role: handler
+  - id: totals
+    path: assets/js/logic.js
+    symbol: orderTotals
+    lines: [43, 48]
+    sha256: a31c1ff6e4c1782907c24a30a7a72e9a13887ec5f657cd388f3fc558f1e75776
+    role: handler
+  - id: reader-progress
+    path: assets/js/reader.js
+    symbol: update
+    lines: [45, 52]
+    sha256: a3d094154fedb08f4aa8919441c840e999556d8bfb76de099745c3d6594d0fe5
+    role: handler
+  - id: home-page
+    path: scripts/lib/pages.js
+    symbol: index
+    lines: [115, 184]
+    sha256: 5d3cf879477fbb38ebafada711e7524bfa839650c3447e5010506e0214e5f644
+    role: renders
+screens:
+  - route: /
+    file: index.html
+    line: 1
+  - route: /read.html
+    file: read.html
+    line: 1
+  - route: /checkout.html
+    file: checkout.html
+    line: 1
+  - route: /press.html
+    file: press.html
+    line: 1
+flows:
+  - name: make it your book
+    steps: ["edit content.js (title, author, launch date, prices, chapters)", "swap content/chapter-1.html", "./dev.sh", "open http://127.0.0.1:5360 at 1440 and 390 wide", "npm test"]
+    demo:
+      start: ./dev.sh
+      url: http://127.0.0.1:5360/checkout.html
+      action: choose a format, fill the details, press Place test order
+      expect: "order confirmation with the payload it would send, no network request"
+services: []
+verify:
+  - npm test
